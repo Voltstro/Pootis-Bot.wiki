@@ -21,7 +21,7 @@ Here is a list of current Commands. **A LOT OF THESE COMMANDS ARE INCOMPLETE**
 For server owner
 ```
 * setupwelcomeid - You input a channel id of the welcome channel you want the bot welcome people in | COMPLETE
-* togglewelcome - Enables/Disabled the welcome feature
+* togglewelcome - Enables/Disabled the welcome feature | COMPLETE
 * setupadmin - You input the admin role name | INCOMPLETE
 * addserver - FOR DEVELOPMENT, adds the server to the serverlist file | PLAN TO REMOVE
 ```
