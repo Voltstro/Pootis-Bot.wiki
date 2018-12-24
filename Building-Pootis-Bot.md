@@ -25,5 +25,11 @@ Yours may not look exactly the same.
 If this is the first time opening you may have some errors. This are safe and will not stop you from building the project, they should go away soon
 
 ## Building
-You should be able to build the project straight away by pressing build button up top: 
+You should be able to build the project straight away by pressing build button up top: ![Pootis Build Button](https://github.com/CreepysinProjects/Pootis-Bot/blob/master/Images/pootisbotbuild.PNG)
+
+Or by going **Build -> Build Pootis-Bot**
+
+You should now see a console asking for you bot's token.
+
+If you want to know how to setup the Pootis-Bot you can so here.
 
