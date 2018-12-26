@@ -24,7 +24,7 @@ If you get any messages saying .NET Core [Version Here] isn't installed then you
 
 If you successfully open the project you should now be seeing something like this:
 ![Pootis-Bot Opened](https://github.com/CreepysinProjects/Pootis-Bot/blob/master/Images/pootisbotopen.PNG)
-Yours may not look exactly the same.
+Your layout may not look exactly like mine.
 
 If this is the first time opening you may have some errors. These are safe and will not stop you from building the project, they should go away soon.
 
