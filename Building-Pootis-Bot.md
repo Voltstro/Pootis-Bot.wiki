@@ -11,6 +11,10 @@ To open the Pootis-Bot project file you will need:
 The project was created using Visual Studio 2017 as it IDE so it is recommend using that.
 This guide will be using Visual Studio 2017
 
+[Download Visual Studio](https://visualstudio.microsoft.com)
+
+[Download .NET Core](https://dotnet.microsoft.com/download)
+
 ### Setup
 After downloading the Pootis-Bot files you should see something like this: 
 ![Pootis-Bot Files](https://github.com/CreepysinProjects/Pootis-Bot/blob/master/Images/pootisbotfiles.PNG)
