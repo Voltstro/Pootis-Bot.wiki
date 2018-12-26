@@ -26,7 +26,7 @@ If you successfully open the project you should now be seeing something like thi
 ![Pootis-Bot Opened](https://github.com/CreepysinProjects/Pootis-Bot/blob/master/Images/pootisbotopen.PNG)
 Yours may not look exactly the same.
 
-If this is the first time opening you may have some errors. This are safe and will not stop you from building the project, they should go away soon
+If this is the first time opening you may have some errors. These are safe and will not stop you from building the project, they should go away soon.
 
 ## Building
 You should be able to build the project straight away by pressing build button up top: ![Pootis Build Button](https://github.com/CreepysinProjects/Pootis-Bot/blob/master/Images/pootisbotbuild.PNG)
