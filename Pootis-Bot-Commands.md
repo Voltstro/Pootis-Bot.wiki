@@ -21,6 +21,12 @@ The permission system is not fully added yet.
 |`warn [User]`            |Warns an user             |Completed |Staff             |Planed               |
 |`profile`                |Displays your profile     |Semi      |None              |No                   |
 
+## Fun
+|Command                  |Description               |Status    |Default Permission|Changeable Permission|
+|-------------------------|--------------------------|----------|------------------|---------------------|
+|`youtube [Search]`       |Searches youtube          |Semi      |None              |Planed               |
+|`giphy [Search]`         |Searches giphy            |Semi      |None              |Planed               |
+
 ## Server Setup
 |Command                  |Description                                               |Status    |Default Permission|Changeable Permission|
 |-------------------------|----------------------------------------------------------|----------|------------------|---------------------|
