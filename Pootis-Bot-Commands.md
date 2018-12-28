@@ -6,6 +6,11 @@ All commands are in lower case.
 
 The permission system is not fully added yet.
 
+### Understanding the table.
+|Command                  |Description               |Status    |Default Permission|Changeable Permission|
+|-------------------------|--------------------------|----------|------------------|---------------------|
+|This is the command itself. Its what you put in to run the command|A short description of what the command does|Is the command completed|The default permission it comes out of the box|Is the default permission chargeable|
+
 ## General
 |Command                        |Description                          |Status    |Default Permission|Changeable Permission|
 |-------------------------------|-------------------------------------|----------|------------------|---------------------|
@@ -26,6 +31,7 @@ The permission system is not fully added yet.
 |-------------------------|--------------------------|----------|------------------|---------------------|
 |`youtube [Search]`       |Searches youtube          |Semi      |None              |Planed               |
 |`giphy [Search]`         |Searches giphy            |Semi      |None              |Planed               |
+|`google [Search]`        |Searches google           |Semi      |None              |Planed               |
 
 ## Server Setup
 |Command                  |Description                                               |Status    |Default Permission|Changeable Permission|
