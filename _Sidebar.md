@@ -1,4 +1,4 @@
-![Pootis-Bot](https://github.com/Creepysin/Pootis-Bot/blob/master/doc.png)
+![Pootis-Bot](https://github.com/Creepysin/Pootis-Bot/blob/master/Pootis-Bot/bot.png)
 
 ## Pootis Bot
 
